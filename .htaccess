@@ -1,0 +1,13 @@
+
+RewriteEngine on
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-SSL} !on
+RewriteCond %{HTTP_HOST} ^bwizaart\.com$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.bwizaart\.com$
+RewriteRule ^/?$ "https\:\/\/bwizaart\.com\/" [R=301,L]
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-SSL} !on
+RewriteCond %{HTTP_HOST} ^iganow\.tech$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.iganow\.tech$
+RewriteRule ^/?$ "https\:\/\/iganow\.tech\/" [R=301,L]
+

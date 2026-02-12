@@ -1,0 +1,62 @@
+[06-Aug-2025 10:24:15 UTC] PHP Warning:  require_once(../config/Database.php): Failed to open stream: No such file or directory in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-dashboard.php on line 5
+[06-Aug-2025 10:24:15 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/Database.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-dashboard.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-dashboard.php on line 5
+[06-Aug-2025 10:24:18 UTC] PHP Warning:  require_once(../config/Database.php): Failed to open stream: No such file or directory in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-availability.php on line 4
+[06-Aug-2025 10:24:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/Database.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-availability.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-availability.php on line 4
+[06-Aug-2025 10:24:19 UTC] PHP Warning:  require_once(../config/Database.php): Failed to open stream: No such file or directory in /home/bookhjlw/iganow.tech/tutor-dashboard/my-sessions.php on line 3
+[06-Aug-2025 10:24:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/Database.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bookhjlw/iganow.tech/tutor-dashboard/my-sessions.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/bookhjlw/iganow.tech/tutor-dashboard/my-sessions.php on line 3
+[06-Aug-2025 10:24:22 UTC] PHP Warning:  require_once(../config/Database.php): Failed to open stream: No such file or directory in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-messages.php on line 3
+[06-Aug-2025 10:24:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/Database.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-messages.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-messages.php on line 3
+[06-Aug-2025 10:24:26 UTC] PHP Warning:  require_once(../config/Database.php): Failed to open stream: No such file or directory in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-messages.php on line 3
+[06-Aug-2025 10:24:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/Database.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-messages.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-messages.php on line 3
+[06-Aug-2025 10:24:30 UTC] PHP Warning:  require_once(../config/Database.php): Failed to open stream: No such file or directory in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-messages.php on line 3
+[06-Aug-2025 10:24:30 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/Database.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-messages.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-messages.php on line 3
+[06-Aug-2025 10:24:31 UTC] PHP Warning:  require_once(../config/Database.php): Failed to open stream: No such file or directory in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-withdraw.php on line 3
+[06-Aug-2025 10:24:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/Database.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-withdraw.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-withdraw.php on line 3
+[06-Aug-2025 10:24:34 UTC] PHP Warning:  require_once(../config/Database.php): Failed to open stream: No such file or directory in /home/bookhjlw/iganow.tech/tutor-dashboard/my-sessions.php on line 3
+[06-Aug-2025 10:24:34 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/Database.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bookhjlw/iganow.tech/tutor-dashboard/my-sessions.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/bookhjlw/iganow.tech/tutor-dashboard/my-sessions.php on line 3
+[06-Aug-2025 10:24:35 UTC] PHP Warning:  require_once(../config/Database.php): Failed to open stream: No such file or directory in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-dashboard.php on line 5
+[06-Aug-2025 10:24:35 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/Database.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-dashboard.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/bookhjlw/iganow.tech/tutor-dashboard/tutor-dashboard.php on line 5
+[25-Aug-2025 14:26:53 UTC] PHP Fatal error:  Cannot declare class Database, because the name is already in use in /home/bookhjlw/iganow.tech/config/database.php on line 2
+[25-Aug-2025 15:49:12 UTC] PHP Fatal error:  Cannot declare class Database, because the name is already in use in /home/bookhjlw/iganow.tech/config/database.php on line 2
+[27-Aug-2025 11:49:04 UTC] PHP Fatal error:  Cannot declare class Database, because the name is already in use in /home/bookhjlw/iganow.tech/config/database.php on line 2
+[31-Aug-2025 19:15:25 UTC] PHP Fatal error:  Cannot declare class Database, because the name is already in use in /home/bookhjlw/iganow.tech/config/database.php on line 2
+[31-Aug-2025 19:23:06 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/bookhjlw/iganow.tech/tutor-dashboard/header.php:87) in /home/bookhjlw/iganow.tech/tutor-dashboard/profile.php on line 161
+[31-Aug-2025 19:25:23 UTC] PHP Fatal error:  Cannot declare class Database, because the name is already in use in /home/bookhjlw/iganow.tech/config/database.php on line 2
+[31-Aug-2025 19:26:16 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/bookhjlw/iganow.tech/tutor-dashboard/header.php:13
+Stack trace:
+#0 /home/bookhjlw/iganow.tech/tutor-dashboard/profile.php(2): require()
+#1 {main}
+  thrown in /home/bookhjlw/iganow.tech/tutor-dashboard/header.php on line 13
+[31-Aug-2025 19:27:12 UTC] PHP Fatal error:  Cannot declare class Database, because the name is already in use in /home/bookhjlw/iganow.tech/config/database.php on line 2
+[31-Aug-2025 21:18:12 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/bookhjlw/iganow.tech/tutor-dashboard/header.php:87) in /home/bookhjlw/iganow.tech/tutor-dashboard/profile.php on line 161
+[31-Aug-2025 21:18:33 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/bookhjlw/iganow.tech/tutor-dashboard/header.php:87) in /home/bookhjlw/iganow.tech/tutor-dashboard/profile.php on line 161
+[02-Sep-2025 07:52:22 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/bookhjlw/iganow.tech/tutor-dashboard/header.php:87) in /home/bookhjlw/iganow.tech/tutor-dashboard/profile.php on line 161
+[02-Sep-2025 07:56:35 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/bookhjlw/iganow.tech/tutor-dashboard/header.php:87) in /home/bookhjlw/iganow.tech/tutor-dashboard/profile.php on line 161
+[02-Sep-2025 07:57:19 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/bookhjlw/iganow.tech/tutor-dashboard/header.php:87) in /home/bookhjlw/iganow.tech/tutor-dashboard/profile.php on line 161

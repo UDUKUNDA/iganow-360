@@ -1,0 +1,862 @@
+[06-Aug-2025 12:20:35 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 12:20:35 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 12:21:46 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 12:21:46 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 12:22:02 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 12:22:02 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 10:22:12 UTC] PHP Warning:  require_once(../config/Database.php): Failed to open stream: No such file or directory in /home/bookhjlw/iganow.tech/admin-dashboard/withdraw.php on line 5
+[06-Aug-2025 10:22:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/Database.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bookhjlw/iganow.tech/admin-dashboard/withdraw.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/bookhjlw/iganow.tech/admin-dashboard/withdraw.php on line 5
+[06-Aug-2025 10:22:57 UTC] PHP Warning:  require_once(../config/Database.php): Failed to open stream: No such file or directory in /home/bookhjlw/iganow.tech/admin-dashboard/withdraw.php on line 5
+[06-Aug-2025 10:22:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/Database.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bookhjlw/iganow.tech/admin-dashboard/withdraw.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/bookhjlw/iganow.tech/admin-dashboard/withdraw.php on line 5
+[06-Aug-2025 10:23:13 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 10:23:15 UTC] PHP Warning:  require_once(../config/Database.php): Failed to open stream: No such file or directory in /home/bookhjlw/iganow.tech/admin-dashboard/admin-messages.php on line 3
+[06-Aug-2025 10:23:15 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/Database.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bookhjlw/iganow.tech/admin-dashboard/admin-messages.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/bookhjlw/iganow.tech/admin-dashboard/admin-messages.php on line 3
+[06-Aug-2025 10:23:25 UTC] PHP Warning:  require_once(../config/Database.php): Failed to open stream: No such file or directory in /home/bookhjlw/iganow.tech/admin-dashboard/admin-messages.php on line 3
+[06-Aug-2025 10:23:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/Database.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bookhjlw/iganow.tech/admin-dashboard/admin-messages.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/bookhjlw/iganow.tech/admin-dashboard/admin-messages.php on line 3
+[06-Aug-2025 10:23:32 UTC] PHP Warning:  require(../config/Database.php): Failed to open stream: No such file or directory in /home/bookhjlw/iganow.tech/admin-dashboard/tutor-subject.php on line 3
+[06-Aug-2025 10:23:32 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/Database.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bookhjlw/iganow.tech/admin-dashboard/tutor-subject.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/bookhjlw/iganow.tech/admin-dashboard/tutor-subject.php on line 3
+[06-Aug-2025 10:35:39 UTC] PHP Warning:  require_once(../config/Database.php): Failed to open stream: No such file or directory in /home/bookhjlw/iganow.tech/admin-dashboard/send-message.php on line 2
+[06-Aug-2025 10:35:39 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/Database.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bookhjlw/iganow.tech/admin-dashboard/send-message.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/bookhjlw/iganow.tech/admin-dashboard/send-message.php on line 2
+[06-Aug-2025 10:43:15 UTC] PHP Warning:  require_once(../config/Database.php): Failed to open stream: No such file or directory in /home/bookhjlw/iganow.tech/admin-dashboard/send-message.php on line 2
+[06-Aug-2025 10:43:15 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/Database.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bookhjlw/iganow.tech/admin-dashboard/send-message.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/bookhjlw/iganow.tech/admin-dashboard/send-message.php on line 2
+[06-Aug-2025 11:39:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 11:40:01 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 13:40:11 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 13:40:11 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 11:40:27 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 11:40:31 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 14:23:17 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 14:23:17 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 14:24:06 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 14:24:06 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 14:59:35 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 14:59:35 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 15:24:42 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 15:24:42 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 15:29:33 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 15:29:33 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 13:43:19 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 16:32:10 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 16:32:10 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 16:39:15 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 16:39:15 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 14:41:31 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 14:41:42 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 16:46:48 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 16:46:48 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 18:11:22 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 18:11:22 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 16:24:10 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Aug-2025 16:24:16 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[07-Aug-2025 11:43:29 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[07-Aug-2025 11:43:29 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[10-Aug-2025 11:05:50 UTC] PHP Warning:  Undefined variable $first_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 143
+[10-Aug-2025 11:05:50 UTC] PHP Warning:  Undefined variable $last_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 143
+[10-Aug-2025 11:05:59 UTC] PHP Warning:  Undefined variable $first_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 143
+[10-Aug-2025 11:05:59 UTC] PHP Warning:  Undefined variable $last_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 143
+[10-Aug-2025 11:07:07 UTC] PHP Warning:  Undefined variable $first_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 143
+[10-Aug-2025 11:07:07 UTC] PHP Warning:  Undefined variable $last_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 143
+[10-Aug-2025 11:08:55 UTC] PHP Warning:  Undefined variable $first_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 144
+[10-Aug-2025 11:08:55 UTC] PHP Warning:  Undefined variable $last_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 144
+[10-Aug-2025 11:15:15 UTC] PHP Warning:  Undefined variable $first_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 144
+[10-Aug-2025 11:15:15 UTC] PHP Warning:  Undefined variable $last_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 144
+[10-Aug-2025 11:16:50 UTC] PHP Warning:  Undefined variable $first_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 144
+[10-Aug-2025 11:16:50 UTC] PHP Warning:  Undefined variable $last_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 144
+[10-Aug-2025 11:23:59 UTC] PHP Warning:  Undefined variable $first_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 144
+[10-Aug-2025 11:23:59 UTC] PHP Warning:  Undefined variable $last_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 144
+[10-Aug-2025 11:33:47 UTC] PHP Warning:  Undefined array key "error" in /home/bookhjlw/iganow.tech/admin-dashboard/manage-users.php on line 211
+[10-Aug-2025 11:33:58 UTC] PHP Warning:  Undefined array key "msg" in /home/bookhjlw/iganow.tech/admin-dashboard/manage-users.php on line 201
+[10-Aug-2025 11:36:03 UTC] PHP Warning:  Undefined variable $first_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 144
+[10-Aug-2025 11:36:03 UTC] PHP Warning:  Undefined variable $last_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 144
+[10-Aug-2025 11:40:05 UTC] PHP Warning:  Undefined variable $first_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 144
+[10-Aug-2025 11:40:05 UTC] PHP Warning:  Undefined variable $last_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 144
+[10-Aug-2025 11:40:31 UTC] PHP Warning:  Undefined variable $first_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 144
+[10-Aug-2025 11:40:31 UTC] PHP Warning:  Undefined variable $last_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 144
+[10-Aug-2025 20:21:34 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[10-Aug-2025 20:21:34 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Aug-2025 16:45:10 UTC] PHP Warning:  Undefined variable $first_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 144
+[11-Aug-2025 16:45:10 UTC] PHP Warning:  Undefined variable $last_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 144
+[11-Aug-2025 16:46:10 UTC] PHP Warning:  Undefined variable $first_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 144
+[11-Aug-2025 16:46:10 UTC] PHP Warning:  Undefined variable $last_name in /home/bookhjlw/iganow.tech/admin-dashboard/verify_email.php on line 144
+[11-Aug-2025 17:50:29 UTC] PHP Parse error:  Unmatched '}' in /home/bookhjlw/iganow.tech/admin-dashboard/unverify_email.php on line 212
+[12-Aug-2025 06:06:50 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[12-Aug-2025 06:06:50 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[13-Aug-2025 09:08:56 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[13-Aug-2025 09:08:56 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[13-Aug-2025 07:09:22 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[13-Aug-2025 07:09:30 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[13-Aug-2025 07:10:39 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[13-Aug-2025 11:12:02 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[13-Aug-2025 11:12:02 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[13-Aug-2025 09:12:31 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[13-Aug-2025 11:13:20 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[13-Aug-2025 11:13:20 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[13-Aug-2025 10:48:49 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[13-Aug-2025 12:49:06 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[13-Aug-2025 12:49:06 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[13-Aug-2025 10:55:54 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[13-Aug-2025 10:56:06 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[13-Aug-2025 13:57:07 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[13-Aug-2025 13:57:07 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Aug-2025 08:47:59 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Aug-2025 08:47:59 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Aug-2025 08:48:09 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Aug-2025 08:48:09 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Aug-2025 06:48:49 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Aug-2025 06:50:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Aug-2025 06:50:35 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Aug-2025 06:50:54 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Aug-2025 06:51:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Aug-2025 06:51:14 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Aug-2025 08:51:33 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Aug-2025 08:51:33 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Aug-2025 06:52:05 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[16-Aug-2025 10:11:49 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[16-Aug-2025 10:12:28 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[20-Aug-2025 09:04:04 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[20-Aug-2025 09:04:04 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[20-Aug-2025 09:05:38 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[20-Aug-2025 09:05:38 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[21-Aug-2025 05:05:36 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[21-Aug-2025 05:05:55 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[21-Aug-2025 07:06:04 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[21-Aug-2025 07:06:04 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[23-Aug-2025 09:25:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[23-Aug-2025 10:54:30 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[23-Aug-2025 12:54:41 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[23-Aug-2025 12:54:41 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Aug-2025 07:46:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Aug-2025 07:47:01 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Aug-2025 07:47:34 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Aug-2025 07:53:07 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Aug-2025 07:53:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Aug-2025 07:53:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Aug-2025 07:53:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Aug-2025 07:54:15 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Aug-2025 15:12:31 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Aug-2025 15:12:31 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Aug-2025 17:08:08 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Aug-2025 17:09:18 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Aug-2025 17:10:42 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Aug-2025 19:10:52 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Aug-2025 19:10:52 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[30-Aug-2025 17:50:29 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[30-Aug-2025 17:50:29 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[30-Aug-2025 17:52:12 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[30-Aug-2025 17:52:12 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 13:46:28 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 13:46:28 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 13:54:46 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 13:54:46 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 14:00:27 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 14:00:27 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 14:02:08 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 14:02:08 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 14:02:13 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 14:02:13 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 14:03:30 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 14:03:30 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 14:03:45 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 14:03:45 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 14:04:55 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 14:04:55 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 14:05:38 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 14:05:38 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 14:06:58 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 14:06:58 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 14:30:11 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 14:30:11 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 22:18:29 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 22:18:29 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 22:19:11 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 22:19:11 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 22:43:09 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[31-Aug-2025 22:43:09 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Sep-2025 20:00:49 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Sep-2025 20:00:49 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Sep-2025 20:01:22 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Sep-2025 20:01:22 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Sep-2025 20:56:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Sep-2025 22:56:46 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Sep-2025 22:56:46 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Sep-2025 22:58:59 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Sep-2025 22:58:59 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[28-Sep-2025 12:03:38 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[28-Sep-2025 12:03:38 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Oct-2025 15:37:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Oct-2025 15:37:16 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Oct-2025 15:37:35 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[06-Oct-2025 15:37:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[12-Oct-2025 11:42:10 UTC] Email error: SMTP Error: Could not authenticate.
+[12-Oct-2025 11:47:19 UTC] Email error: SMTP Error: Could not authenticate.
+[12-Oct-2025 11:51:02 UTC] Email error: SMTP Error: Could not authenticate.
+[12-Oct-2025 11:52:53 UTC] Email error: SMTP Error: Could not authenticate.
+[12-Oct-2025 11:55:12 UTC] Email error: SMTP Error: Could not authenticate.
+[12-Oct-2025 12:01:33 UTC] Email error: SMTP Error: Could not authenticate.
+[12-Oct-2025 12:04:23 UTC] Email error: SMTP Error: Could not authenticate.
+[12-Oct-2025 12:08:02 UTC] Email error: SMTP Error: Could not authenticate.
+[12-Oct-2025 12:14:40 UTC] Email error: SMTP Error: Could not authenticate.
+[12-Oct-2025 12:16:58 UTC] Email error: SMTP Error: Could not authenticate.
+[12-Oct-2025 12:22:39 UTC] Email error: SMTP Error: Could not authenticate.
+[15-Oct-2025 08:30:59 UTC] Email error: SMTP Error: Could not authenticate.
+[15-Oct-2025 09:00:36 UTC] Email error: SMTP Error: Could not authenticate.
+[15-Oct-2025 09:01:14 UTC] Email error: SMTP Error: Could not authenticate.
+[15-Oct-2025 09:04:57 UTC] Email error: SMTP Error: Could not authenticate.
+[15-Oct-2025 09:06:11 UTC] Email error: SMTP Error: Could not authenticate.
+[18-Oct-2025 05:08:44 UTC] Email error: SMTP Error: Could not authenticate.
+[18-Oct-2025 05:09:08 UTC] Email error: SMTP Error: Could not authenticate.
+[18-Oct-2025 05:09:22 UTC] Email error: SMTP Error: Could not authenticate.
+[18-Oct-2025 05:11:57 UTC] Email error: SMTP Error: Could not authenticate.
+[20-Oct-2025 10:55:46 UTC] Email error: SMTP Error: Could not authenticate.
+[20-Oct-2025 13:34:53 UTC] Email error: SMTP Error: Could not authenticate.
+[20-Oct-2025 13:36:52 UTC] Email error: SMTP Error: Could not authenticate.
+[21-Oct-2025 15:34:44 UTC] Email error: SMTP Error: Could not authenticate.
+[21-Oct-2025 15:41:59 UTC] Email error: SMTP Error: Could not authenticate.
+[22-Oct-2025 15:22:38 UTC] Email error: SMTP Error: Could not authenticate.
+[22-Oct-2025 15:28:21 UTC] Email error: SMTP Error: Could not authenticate.
+[22-Oct-2025 15:30:40 UTC] Email error: SMTP Error: Could not authenticate.
+[23-Oct-2025 18:01:11 UTC] Email error: SMTP Error: Could not authenticate.
+[25-Oct-2025 09:16:59 UTC] Email error: SMTP Error: Could not authenticate.
+[25-Oct-2025 09:18:05 UTC] Email error: SMTP Error: Could not authenticate.
+[25-Oct-2025 09:22:48 UTC] Email error: SMTP Error: Could not authenticate.
+[25-Oct-2025 09:23:20 UTC] Email error: SMTP Error: Could not authenticate.
+[25-Oct-2025 09:26:36 UTC] Email error: SMTP Error: Could not authenticate.
+[25-Oct-2025 09:33:51 UTC] Email error: SMTP Error: Could not authenticate.
+[25-Oct-2025 09:37:13 UTC] Email error: SMTP Error: Could not authenticate.
+[25-Oct-2025 09:37:41 UTC] Email error: SMTP Error: Could not authenticate.
+[25-Oct-2025 19:26:27 UTC] Email error: SMTP Error: Could not authenticate.
+[27-Oct-2025 10:40:16 UTC] Email error: SMTP Error: Could not authenticate.
+[31-Oct-2025 04:27:59 UTC] Email error: SMTP Error: Could not authenticate.
+[31-Oct-2025 04:31:38 UTC] Email error: SMTP Error: Could not authenticate.
+[31-Oct-2025 04:32:40 UTC] Email error: SMTP Error: Could not authenticate.
+[31-Oct-2025 04:41:28 UTC] Email error: SMTP Error: Could not authenticate.
+[31-Oct-2025 04:46:21 UTC] Email error: SMTP Error: Could not authenticate.
+[31-Oct-2025 04:48:21 UTC] Email error: SMTP Error: Could not authenticate.
+[31-Oct-2025 04:57:07 UTC] Email error: SMTP Error: Could not authenticate.
+[04-Nov-2025 11:11:48 UTC] Email error: SMTP Error: Could not authenticate.
+[04-Nov-2025 16:33:12 UTC] Email error: SMTP Error: Could not authenticate.
+[16-Nov-2025 13:19:59 UTC] Email error: SMTP Error: Could not authenticate.
+[19-Nov-2025 12:57:45 UTC] Email error: SMTP Error: Could not authenticate.
+[20-Nov-2025 15:18:22 UTC] Email error: SMTP Error: Could not authenticate.
+[02-Dec-2025 12:42:11 UTC] Email error: SMTP Error: Could not authenticate.
+[02-Dec-2025 12:42:30 UTC] Email error: SMTP Error: Could not authenticate.
+[02-Dec-2025 12:42:45 UTC] Email error: SMTP Error: Could not authenticate.
+[02-Dec-2025 12:44:28 UTC] Email error: SMTP Error: Could not authenticate.
+[09-Dec-2025 15:41:10 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 15:51:58 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 15:54:30 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 15:54:40 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 15:54:40 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/bookhjlw/iganow.tech/admin-dashboard/header.php:15) in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php on line 34
+[09-Dec-2025 15:54:54 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 15:54:54 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/bookhjlw/iganow.tech/admin-dashboard/header.php:15) in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php on line 19
+[09-Dec-2025 15:56:41 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 15:56:41 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/bookhjlw/iganow.tech/admin-dashboard/header.php:15) in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php on line 19
+[09-Dec-2025 15:56:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 15:57:35 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 15:59:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 15:59:47 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:02:07 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:05:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:06:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:07:08 UTC] PHP Warning:  Undefined array key "short_description" in /home/bookhjlw/iganow.tech/admin-dashboard/edit_scholarship.php on line 25
+[09-Dec-2025 16:07:08 UTC] PHP Warning:  Undefined array key "full_description" in /home/bookhjlw/iganow.tech/admin-dashboard/edit_scholarship.php on line 26
+[09-Dec-2025 16:07:08 UTC] PHP Warning:  Undefined array key "eligibility_criteria" in /home/bookhjlw/iganow.tech/admin-dashboard/edit_scholarship.php on line 27
+[09-Dec-2025 16:07:08 UTC] PHP Warning:  Undefined array key "application_deadline" in /home/bookhjlw/iganow.tech/admin-dashboard/edit_scholarship.php on line 29
+[09-Dec-2025 16:07:08 UTC] PHP Warning:  Undefined array key "application_method" in /home/bookhjlw/iganow.tech/admin-dashboard/edit_scholarship.php on line 31
+[09-Dec-2025 16:07:08 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:07:19 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:07:25 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:07:30 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:07:30 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/bookhjlw/iganow.tech/admin-dashboard/header.php:15) in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php on line 19
+[09-Dec-2025 16:12:49 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:12:59 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:13:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:13:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:14:04 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:18:13 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:18:15 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:18:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:18:57 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:19:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:19:01 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:19:36 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 16:19:40 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 18:56:44 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[09-Dec-2025 18:56:44 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:04:39 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:05:52 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:05:58 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:06:05 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:06:08 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:06:10 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:06:17 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 12:07:11 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 12:07:11 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:07:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:07:13 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:07:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:08:04 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:10:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:10:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:11:14 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:11:19 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:14:05 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:14:16 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:14:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:14:45 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:15:47 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:15:57 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:16:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:16:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:16:40 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:16:42 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:16:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:17:17 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:17:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:20:19 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:20:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:20:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:20:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:21:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:22:09 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:23:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:24:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:24:40 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:41:01 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:41:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:41:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:43:09 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:53:08 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:53:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:53:35 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:53:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[11-Dec-2025 10:54:01 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[13-Dec-2025 11:47:31 UTC] Email error: SMTP Error: Could not authenticate.
+[13-Dec-2025 11:48:10 UTC] Email error: SMTP Error: Could not authenticate.
+[13-Dec-2025 11:48:53 UTC] Email error: SMTP Error: Could not authenticate.
+[14-Dec-2025 15:35:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[14-Dec-2025 15:36:15 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[14-Dec-2025 15:36:33 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[14-Dec-2025 16:09:05 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[14-Dec-2025 16:22:29 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 07:32:39 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 07:32:59 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 07:43:42 UTC] Admin scholarships page loaded
+[15-Dec-2025 07:43:42 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 07:44:29 UTC] Admin scholarships page loaded
+[15-Dec-2025 07:44:29 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 07:44:33 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 07:44:38 UTC] Admin scholarships page loaded
+[15-Dec-2025 07:44:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 07:44:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 07:45:00 UTC] Admin scholarships page loaded
+[15-Dec-2025 07:45:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 07:46:58 UTC] Admin scholarships page loaded
+[15-Dec-2025 07:46:58 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 07:47:21 UTC] === DEBUG SCHOOL SUBMISSION ===
+[15-Dec-2025 07:47:21 UTC] POST data: Array
+(
+    [name] => Christian MUNEZERO
+    [location] => Rusizi
+    [description] => fsdfsdf
+    [contact_email] => testing@gmail.com
+    [contact_phone] => +1 (427) 375-1966
+    [website] => https://bookyourwanda.com
+    [is_active] => on
+)
+
+[15-Dec-2025 07:47:21 UTC] FILES data: Array
+(
+    [logo] => Array
+        (
+            [name] => cofffee.jpeg
+            [full_path] => cofffee.jpeg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpbdbi1h
+            [error] => 0
+            [size] => 120557
+        )
+
+)
+
+[15-Dec-2025 07:47:21 UTC] ==============================
+[15-Dec-2025 07:47:21 UTC] Admin scholarships page loaded
+[15-Dec-2025 07:47:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 07:55:34 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 07:56:19 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 07:56:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 07:56:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 07:57:25 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 07:57:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 07:59:56 UTC] PHP Warning:  require(../confilg/database.php): Failed to open stream: No such file or directory in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php on line 11
+[15-Dec-2025 07:59:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../confilg/database.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php on line 11
+[15-Dec-2025 07:59:59 UTC] PHP Warning:  require(../confilg/database.php): Failed to open stream: No such file or directory in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php on line 11
+[15-Dec-2025 07:59:59 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../confilg/database.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php on line 11
+[15-Dec-2025 08:00:02 UTC] PHP Warning:  require(../confilg/database.php): Failed to open stream: No such file or directory in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php on line 11
+[15-Dec-2025 08:00:02 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../confilg/database.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php on line 11
+[15-Dec-2025 08:00:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 08:00:31 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 08:04:25 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:04:25 UTC] Request Method: POST
+[15-Dec-2025 08:04:25 UTC] POST Data: Array
+(
+    [name] => Christian MUNEZERO
+    [location] => Rusizi
+    [description] => fsdfsd
+    [contact_email] => testing@gmail.com
+    [contact_phone] => 0785120223
+    [website] => https://cky.rw/
+    [is_active] => 1
+)
+
+[15-Dec-2025 08:04:25 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:04:25 UTC] SESSION Data: Array
+(
+    [user_id] => 1
+    [user_type] => admin
+    [first_name] => Admin
+    [last_name] => User
+    [email] => admin@iganow.com
+    [profile_image] => 
+)
+
+[15-Dec-2025 08:04:25 UTC] PHP Warning:  Undefined variable $schools in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php on line 630
+[15-Dec-2025 08:04:25 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php on line 630
+[15-Dec-2025 08:04:42 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:04:42 UTC] Request Method: GET
+[15-Dec-2025 08:04:42 UTC] POST Data: Array
+(
+)
+
+[15-Dec-2025 08:04:42 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:04:42 UTC] SESSION Data: Array
+(
+    [user_id] => 1
+    [user_type] => admin
+    [first_name] => Admin
+    [last_name] => User
+    [email] => admin@iganow.com
+    [profile_image] => 
+)
+
+[15-Dec-2025 08:04:42 UTC] PHP Warning:  Undefined variable $schools in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php on line 630
+[15-Dec-2025 08:04:42 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php on line 630
+[15-Dec-2025 08:04:44 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:04:44 UTC] Request Method: GET
+[15-Dec-2025 08:04:44 UTC] POST Data: Array
+(
+)
+
+[15-Dec-2025 08:04:44 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:04:44 UTC] SESSION Data: Array
+(
+    [user_id] => 1
+    [user_type] => admin
+    [first_name] => Admin
+    [last_name] => User
+    [email] => admin@iganow.com
+    [profile_image] => 
+)
+
+[15-Dec-2025 08:04:44 UTC] PHP Warning:  Undefined variable $schools in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php on line 630
+[15-Dec-2025 08:04:44 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php on line 630
+[15-Dec-2025 08:05:49 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:05:49 UTC] Request Method: POST
+[15-Dec-2025 08:05:49 UTC] POST Data: Array
+(
+    [name] => Christian MUNEZERO
+    [location] => Rusizi
+    [description] => des
+    [contact_email] => testing@gmail.com
+    [contact_phone] => 0785120223
+    [website] => https://pir.org/
+    [is_active] => 1
+)
+
+[15-Dec-2025 08:05:49 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:05:49 UTC] SESSION Data: Array
+(
+    [user_id] => 1
+    [user_type] => admin
+    [first_name] => Admin
+    [last_name] => User
+    [email] => admin@iganow.com
+    [profile_image] => 
+)
+
+[15-Dec-2025 08:05:49 UTC] PHP Warning:  Undefined variable $schools in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php on line 630
+[15-Dec-2025 08:05:49 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php on line 630
+[15-Dec-2025 08:14:20 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:14:20 UTC] Request Method: GET
+[15-Dec-2025 08:14:20 UTC] POST Data: Array
+(
+)
+
+[15-Dec-2025 08:14:20 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:14:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 08:14:38 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:14:38 UTC] Request Method: GET
+[15-Dec-2025 08:14:38 UTC] POST Data: Array
+(
+)
+
+[15-Dec-2025 08:14:38 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:14:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 08:15:27 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:15:27 UTC] Request Method: GET
+[15-Dec-2025 08:15:27 UTC] POST Data: Array
+(
+)
+
+[15-Dec-2025 08:15:27 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:15:27 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 08:16:27 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:16:27 UTC] Request Method: GET
+[15-Dec-2025 08:16:27 UTC] POST Data: Array
+(
+)
+
+[15-Dec-2025 08:16:27 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:16:27 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 08:16:33 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:16:33 UTC] Request Method: GET
+[15-Dec-2025 08:16:33 UTC] POST Data: Array
+(
+)
+
+[15-Dec-2025 08:16:33 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:16:33 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 08:24:55 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:24:55 UTC] Request Method: GET
+[15-Dec-2025 08:24:55 UTC] POST Data: Array
+(
+)
+
+[15-Dec-2025 08:24:55 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:24:55 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 08:26:24 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:26:24 UTC] Request Method: GET
+[15-Dec-2025 08:26:24 UTC] POST Data: Array
+(
+)
+
+[15-Dec-2025 08:26:24 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:26:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 08:27:43 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:27:43 UTC] Request Method: GET
+[15-Dec-2025 08:27:43 UTC] POST Data: Array
+(
+)
+
+[15-Dec-2025 08:27:43 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:27:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 08:28:06 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:28:06 UTC] Request Method: GET
+[15-Dec-2025 08:28:06 UTC] POST Data: Array
+(
+)
+
+[15-Dec-2025 08:28:06 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:28:06 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 08:29:55 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:29:55 UTC] Request Method: GET
+[15-Dec-2025 08:29:55 UTC] POST Data: Array
+(
+)
+
+[15-Dec-2025 08:29:55 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:29:55 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 08:34:02 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:34:02 UTC] Request Method: POST
+[15-Dec-2025 08:34:02 UTC] POST Data: Array
+(
+    [name] => Test School 08:16:33
+    [location] => Nairobi, Kenya
+    [description] => Test school description
+    [contact_email] => test@example.com
+    [contact_phone] => +254700000000
+    [website] => https://example.com
+    [is_active] => 1
+    [add_school] => 
+)
+
+[15-Dec-2025 08:34:02 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:34:02 UTC] === ADD SCHOOL FORM SUBMITTED ===
+[15-Dec-2025 08:34:02 UTC] Form Data - Name: 'Test School 08:16:33', Location: 'Nairobi, Kenya'
+[15-Dec-2025 08:34:02 UTC] File upload detected
+[15-Dec-2025 08:34:02 UTC] File uploaded successfully: school_1765787642_693fc7fa25812.jpeg
+[15-Dec-2025 08:34:02 UTC] SUCCESS! School added with ID: 8
+[15-Dec-2025 08:34:02 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:34:02 UTC] Request Method: GET
+[15-Dec-2025 08:34:02 UTC] POST Data: Array
+(
+)
+
+[15-Dec-2025 08:34:02 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:34:02 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 08:34:26 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:34:26 UTC] Request Method: GET
+[15-Dec-2025 08:34:26 UTC] POST Data: Array
+(
+)
+
+[15-Dec-2025 08:34:26 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:34:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 08:41:16 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:41:16 UTC] Request Method: GET
+[15-Dec-2025 08:41:16 UTC] POST Data: Array
+(
+)
+
+[15-Dec-2025 08:41:16 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:41:16 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 08:41:43 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:41:43 UTC] Request Method: GET
+[15-Dec-2025 08:41:43 UTC] POST Data: Array
+(
+)
+
+[15-Dec-2025 08:41:43 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:41:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 08:46:20 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:46:20 UTC] Request Method: GET
+[15-Dec-2025 08:46:20 UTC] POST Data: Array
+(
+)
+
+[15-Dec-2025 08:46:20 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:46:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 08:49:33 UTC] ========== ADMIN SCHOLARSHIPS LOADED ==========
+[15-Dec-2025 08:49:33 UTC] Request Method: GET
+[15-Dec-2025 08:49:33 UTC] POST Data: Array
+(
+)
+
+[15-Dec-2025 08:49:33 UTC] GET Data: Array
+(
+)
+
+[15-Dec-2025 08:49:33 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 08:57:47 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 08:59:33 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 09:01:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 09:08:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 09:10:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 09:13:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 09:17:58 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 09:32:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 09:45:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 09:57:58 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 09:58:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 09:58:09 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 09:58:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 09:58:36 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 09:58:41 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 09:58:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:01:47 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:13:30 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:13:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:13:49 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:19:25 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:19:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:19:45 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:19:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:19:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:48:16 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:48:29 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:51:43 UTC] ========== PROCESS SCHOLARSHIP STARTED ==========
+[15-Dec-2025 10:51:43 UTC] Database connected for scholarship processing
+[15-Dec-2025 10:51:43 UTC] Invalid request - not a POST or missing add_scholarship
+[15-Dec-2025 10:51:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:51:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:51:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:52:14 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:52:18 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:52:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:52:38 UTC] ========== PROCESS SCHOLARSHIP STARTED ==========
+[15-Dec-2025 10:52:38 UTC] Database connected for scholarship processing
+[15-Dec-2025 10:52:38 UTC] Invalid request - not a POST or missing add_scholarship
+[15-Dec-2025 10:52:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:52:49 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 10:52:55 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 11:16:49 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 11:43:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 11:43:14 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 11:43:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 11:44:02 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 11:44:25 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 11:47:32 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 11:47:36 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 12:08:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 12:08:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 12:08:47 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 12:08:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 12:08:56 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/bookhjlw/iganow.tech/admin-dashboard/header.php:15) in /home/bookhjlw/iganow.tech/admin-dashboard/admin_schools.php on line 46
+[15-Dec-2025 12:10:08 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 12:13:01 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 12:13:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 12:13:11 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/bookhjlw/iganow.tech/admin-dashboard/header.php:15) in /home/bookhjlw/iganow.tech/admin-dashboard/admin_scholarships.php on line 37
+[15-Dec-2025 12:18:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 12:18:47 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 12:19:07 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 12:19:16 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 12:19:22 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 12:22:34 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 12:22:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 12:23:09 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 12:23:19 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 12:23:25 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:01:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:01:59 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:02:05 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:02:07 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:02:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:03:27 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:03:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:03:54 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:12:19 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:17:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:17:09 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:17:18 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:17:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:17:33 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:17:34 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:17:35 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:17:36 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:20:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:20:36 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:22:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:23:16 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:23:28 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:23:40 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:23:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:23:51 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:25:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:25:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:25:35 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:25:49 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:25:55 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:27:01 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:27:08 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:27:19 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:27:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:27:34 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:27:42 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:28:04 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:28:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:30:31 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[15-Dec-2025 14:30:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[22-Dec-2025 10:36:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Dec-2025 04:28:34 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Dec-2025 04:29:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Dec-2025 04:30:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Dec-2025 04:31:08 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[25-Dec-2025 04:31:09 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[27-Dec-2025 05:11:07 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[27-Dec-2025 05:12:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[27-Dec-2025 07:12:36 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[27-Dec-2025 07:12:36 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/bookhjlw/iganow.tech/admin-dashboard/header.php on line 2
+[07-Jan-2026 20:45:17 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/smscyyfz/iganow.tech/admin-dashboard/admin_scholarships.php on line 3) in /home/smscyyfz/iganow.tech/admin-dashboard/header.php on line 2
+[07-Jan-2026 20:47:54 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/smscyyfz/iganow.tech/admin-dashboard/admin_scholarships.php on line 3) in /home/smscyyfz/iganow.tech/admin-dashboard/header.php on line 2
+[10-Jan-2026 22:00:38 UTC] Email error: SMTP Error: Could not authenticate.
+[10-Jan-2026 22:00:56 UTC] Email error: SMTP Error: Could not authenticate.
+[10-Jan-2026 22:01:25 UTC] Email error: SMTP Error: Could not authenticate.
+[10-Jan-2026 22:01:57 UTC] Email error: SMTP Error: Could not authenticate.
+[10-Jan-2026 22:02:15 UTC] Email error: SMTP Error: Could not authenticate.
+[10-Jan-2026 22:03:19 UTC] Email error: SMTP Error: Could not authenticate.
+[12-Jan-2026 14:41:18 Africa/Kigali] Error: [8] session_start(): Ignoring session_start() because a session is already active (started from /home/smscyyfz/iganow.tech/admin-dashboard/platform-settings.php on line 3) in /home/smscyyfz/iganow.tech/admin-dashboard/header.php on line 2
+[12-Jan-2026 14:41:18 Africa/Kigali] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/smscyyfz/iganow.tech/admin-dashboard/platform-settings.php on line 3) in /home/smscyyfz/iganow.tech/admin-dashboard/header.php on line 2
+[22-Jan-2026 06:13:54 UTC] Email error: SMTP Error: Could not authenticate.
+[22-Jan-2026 06:15:31 UTC] Email error: SMTP Error: Could not authenticate.
+[22-Jan-2026 06:16:12 UTC] Email error: SMTP Error: Could not authenticate.
+[27-Jan-2026 10:47:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/smscyyfz/iganow.tech/admin-dashboard/admin_scholarships.php on line 3) in /home/smscyyfz/iganow.tech/admin-dashboard/header.php on line 2
